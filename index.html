@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Prayer Times</title>
+</head>
+<body>
+    <h1 id="city-title">مواقيت الصلاة</h1>
+    <select id="city-select" aria-label="اختر المدينة">
+        <option value="Cairo">القاهرة</option>
+        <option value="Alex">الاسكندرية</option>
+        <option value="Giza">الجيزة</option>
+        <option value="Luxor">الاقصر</option>
+        <option value="Aswan">اسوان</option>
+        <option value="Damiet">دمياط</option>
+    </select>
+    <div id="current-date" class="date">...</div>
+
+    <table aria-label="مواقيت الصلاة">
+        <thead>
+            <tr>
+                <th>التوقيت</th>
+                <th>الصلاة</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td id="Fajr">-</td> <td>الفجر</td></tr>
+            <tr><td id="Sunrise">-</td> <td>الشروق</td></tr>
+            <tr><td id="Dhuhr">-</td> <td>الظهر</td></tr>
+            <tr><td id="Asr">-</td> <td>العصر</td></tr>
+            <tr><td id="Maghrib">-</td> <td>المغرب</td></tr>
+            <tr><td id="Isha">-</td> <td>العشاء</td></tr>
+        </tbody>
+    </table>
+    <script src="main.js"></script>
+</body>
+</html>
